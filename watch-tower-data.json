@@ -1,0 +1,68 @@
+{
+  "version": "v3",
+  "title": "THE WATCH TOWER",
+  "kicker": "Rainier Square · 1:600 watch travel case",
+  "scale": "1:600",
+  "height_mm": 454.49,
+  "footprint_mm": [
+    170.67,
+    120.0
+  ],
+  "seam_z_mm": 415.5,
+  "floor_z_mm": 48.667,
+  "core_square_mm": 53.0,
+  "pillow_width_mm": 46.0,
+  "pillow_depth_mm": 36.0,
+  "pillow_length_mm": 67.0,
+  "pillow_centre_xy_mm": [
+    -33.25,
+    -14.75
+  ],
+  "pillow_centres_z_mm": [
+    84.6667,
+    153.6667,
+    222.6667,
+    291.6667
+  ],
+  "watch_face_y_mm": 3.25,
+  "watch_thickness_max_mm": 13.0,
+  "watch_dial_max_mm": 44.0,
+  "pillow_assumption": "46 x 67 x 36 mm oval watch-box pillow (buy separately)",
+  "base_engraving": "CHRISTOPHER ALLAN",
+  "base_engraving_depth_mm": 1.4,
+  "base_engraving_plateau_z_mm": 14.6667,
+  "base_engraving_bounds_xy_mm": [
+    -76.0,
+    76.0,
+    37.0,
+    57.0
+  ],
+  "parts": [
+    {
+      "file": "stl/01-case-lower.stl",
+      "id": "lower",
+      "label": "01 · lower case",
+      "colour": 13747890,
+      "offset_z": 0.0
+    },
+    {
+      "file": "stl/02-case-lid.stl",
+      "id": "lid",
+      "label": "02 · crown lid",
+      "colour": 13747890,
+      "offset_z": 415.5
+    },
+    {
+      "file": "stl/03-watch-cassette.stl",
+      "id": "cassette",
+      "label": "03 · watch cassette",
+      "colour": 2500394,
+      "offset_z": 48.6667
+    }
+  ],
+  "checks": {
+    "total": 103,
+    "passed": 103,
+    "failed": 0
+  }
+}

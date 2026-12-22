@@ -1,0 +1,11 @@
+Walnut veneer texture maps used by the watch-tower viewer
+=========================================================
+
+Asset: smoked_walnut_veneer
+Source: https://polyhaven.com/a/smoked_walnut_veneer
+License: CC0 1.0 Universal (public domain)
+Author: Poly Haven / texture contributors
+
+Downloaded at 2k JPG (diffuse, OpenGL normal, roughness) from Poly Haven's
+public asset API on 2026-12-21. Display-scene use only; these maps are not
+part of any STL or of the printable model.

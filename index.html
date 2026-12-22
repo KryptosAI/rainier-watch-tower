@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rainier Square · The Watch Tower · 1:600</title>
+<link rel="icon" href="data:,">
+<style>
+  :root{--ink:#f1e9da;--muted:#b2a38c;--accent:#c4a467;--paper:#0b1114;}
+  *{box-sizing:border-box}
+  html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0d0b09;color:var(--ink);
+    font-family:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;}
+  body:before{content:"";position:fixed;inset:0;z-index:-2;
+    background:radial-gradient(1050px 780px at 68% 25%,rgba(98,69,43,.52) 0%,rgba(98,69,43,0) 65%),
+      radial-gradient(680px 520px at 54% 74%,rgba(60,42,27,.40) 0%,rgba(60,42,27,0) 73%),
+      linear-gradient(137deg,#201711 0%,#110d0a 56%,#070605 100%);}
+  body:after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(90deg,rgba(8,6,5,.94) 0%,rgba(8,6,5,.78) 14%,rgba(8,6,5,.35) 28%,rgba(8,6,5,0) 43%);}
+  body.painted:before{background:radial-gradient(1050px 780px at 68% 25%,rgba(118,89,54,.48) 0%,rgba(118,89,54,0) 65%),
+      radial-gradient(680px 520px at 54% 74%,rgba(73,52,32,.38) 0%,rgba(73,52,32,0) 73%),
+      linear-gradient(137deg,#221a12 0%,#120e0a 56%,#080605 100%);}
+  #stage{position:fixed;inset:0;z-index:0;touch-action:none;}
+  #stage canvas{display:block;width:100%;height:100%;outline:none;}
+  #brand{position:fixed;z-index:5;left:clamp(28px,4vw,66px);top:clamp(24px,3.2vw,54px);width:min(32vw,430px);pointer-events:none;}
+  .kicker{display:flex;align-items:center;gap:12px;font-family:"SF Mono",Menlo,Consolas,monospace;
+    font-size:clamp(10px,.78vw,14px);letter-spacing:.16em;text-transform:uppercase;font-weight:650;color:#c8ab75;}
+  .kicker i{display:inline-block;width:34px;height:1.5px;background:var(--accent);}
+  h1{margin:20px 0 18px;font-size:clamp(44px,5.8vw,92px);line-height:.88;letter-spacing:-.055em;font-weight:700;color:#f4ede1;text-shadow:0 2px 28px rgba(0,0,0,.28);}
+  .lede{margin:0;max-width:100%;color:#cfc2ae;font-size:clamp(14px,1.08vw,19px);line-height:1.42;font-weight:500;}
+  .lede b{font-weight:650;color:#fff7e7;}
+  #scale{position:fixed;z-index:5;right:clamp(26px,4vw,64px);top:clamp(26px,3.4vw,56px);text-align:right;pointer-events:none;}
+  #scale .big{font-size:clamp(30px,3.1vw,54px);letter-spacing:-.04em;font-weight:650;line-height:1;color:#f3ead9;}
+  #scale .small{margin-top:9px;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:clamp(9px,.7vw,12px);
+    line-height:1.65;letter-spacing:.08em;text-transform:uppercase;color:#b7a78f;}
+  #detailsBtn{margin-top:12px;padding:3px 0;border:0;border-bottom:1px solid rgba(232,210,172,.45);background:none;
+    color:#e0d0b8;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:10px;letter-spacing:.16em;
+    text-transform:uppercase;cursor:pointer;pointer-events:auto;}
+  #detailsBtn:hover,#detailsBtn:focus-visible{color:#fff6e7;border-color:#fff1dd;outline:none;}
+  #kitBtn{display:inline-block;margin-top:12px;padding:9px 12px;border:1px solid #d6bc85;border-radius:2px;
+    background:#d6bc85;color:#14110d;text-decoration:none;font-family:"SF Mono",Menlo,Consolas,monospace;
+    font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;line-height:1.15;pointer-events:auto;}
+  #kitBtn:hover,#kitBtn:focus-visible{background:#f0dcb2;border-color:#f0dcb2;outline:none;}
+  #kitBtn span{display:block;margin-top:3px;font-size:8px;letter-spacing:.10em;font-weight:500;opacity:.72;}
+  #scrim{position:fixed;inset:0;z-index:4;display:none;background:rgba(4,3,2,.46);}
+  body.detailsOpen #scrim{display:block;}
+  #spec{position:fixed;z-index:20;right:clamp(26px,4vw,64px);top:clamp(150px,13.2vw,225px);text-align:left;
+    width:min(360px,calc(100vw - 52px));max-height:calc(100vh - 260px);overflow:auto;padding:18px 20px 18px;
+    border:1px solid rgba(232,210,172,.32);border-radius:4px;background:rgba(17,12,9,.95);
+    box-shadow:0 28px 80px rgba(0,0,0,.62);backdrop-filter:blur(18px);display:none;pointer-events:auto;
+    font-family:"SF Mono",Menlo,Consolas,monospace;font-size:10px;line-height:1.65;
+    letter-spacing:.06em;text-transform:uppercase;color:#b7a890;}
+  body.detailsOpen #spec{display:block;}
+  .panelHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;color:#f0e5d2;
+    font-size:11px;letter-spacing:.18em;}
+  .panelHead button{border:0;background:none;color:#baa88e;font-family:inherit;font-size:9px;letter-spacing:.13em;
+    text-transform:uppercase;cursor:pointer;padding:0 0 2px;}
+  .panelHead button:hover,.panelHead button:focus-visible{color:#fff1da;outline:none;}
+  .sectionTitle{margin:16px 0 7px;color:#c8ad77;font-size:8px;letter-spacing:.19em;}
+  .optionRow{display:flex;flex-wrap:wrap;gap:5px;}
+  .specText{color:#c0b19c;}
+  #spec b{color:#f2e7d5;font-weight:650;}
+  #modebar{position:fixed;z-index:6;left:50%;bottom:clamp(18px,2.4vw,34px);transform:translateX(-50%);
+    display:flex;align-items:stretch;gap:5px;padding:5px;border:1px solid rgba(235,214,175,.26);border-radius:4px;
+    background:rgba(16,12,9,.86);box-shadow:0 14px 44px rgba(0,0,0,.42);backdrop-filter:blur(12px);}
+  #modebar button{border:0;background:transparent;border-radius:2px;padding:9px 13px;cursor:pointer;
+    font-family:"SF Mono",Menlo,Consolas,monospace;font-size:10px;letter-spacing:.07em;text-transform:uppercase;
+    font-weight:600;color:#d3c4ad;line-height:1.2;text-align:left;white-space:nowrap;}
+  #modebar button:hover{background:rgba(238,216,177,.13);}
+  #modebar button[aria-pressed="true"]{background:#d6bc85;color:#121613;}
+  #modebar button small{display:block;margin-bottom:3px;font-size:9px;letter-spacing:.15em;opacity:.68;}
+  #modebar .sep{width:1px;background:rgba(235,214,175,.2);margin:5px 4px;}
+  #modebar .mini{padding:9px 10px;text-align:center;font-size:9px;}
+  #modebar .mini[aria-pressed="true"]{background:#c4a467;color:#121613;}
+  #hint{position:fixed;z-index:5;left:clamp(28px,4vw,66px);bottom:clamp(22px,2.8vw,36px);pointer-events:none;
+    font-family:"SF Mono",Menlo,Consolas,monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;
+    color:#958a79;line-height:1.7;}
+  #hint b{font-weight:650;color:#d3c6b2;}
+  #specActions{display:flex;flex-direction:column;align-items:flex-start;gap:5px;}
+  .utilrow{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-start;}
+  .chip{display:inline-flex;align-items:center;border:1px solid rgba(236,214,178,.38);border-radius:2px;
+    padding:6px 8px;background:rgba(20,15,11,.72);color:#d4c5ad;text-decoration:none;
+    font-family:"SF Mono",Menlo,Consolas,monospace;font-size:9px;letter-spacing:.07em;line-height:1;
+    text-transform:uppercase;cursor:pointer;}
+  .chip:hover,.chip:focus-visible{background:#d3b783;color:#111512;border-color:#d3b783;outline:none;}
+  .chip[aria-pressed="true"]{background:#d6bc85;color:#121613;border-color:#d6bc85;}
+  #finishLegend{display:none;gap:5px 12px;flex-wrap:wrap;justify-content:flex-start;margin-top:10px;
+    font-size:8px;line-height:1.5;color:#baa98e;}
+  body.painted #finishLegend{display:flex;}
+  #finishLegend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px;
+    border:1px solid rgba(255,244,220,.35);vertical-align:-1px;}
+  #cenote{position:fixed;z-index:6;left:50%;bottom:clamp(78px,8vw,100px);transform:translateX(-50%);
+    font-family:"SF Mono",Menlo,Consolas,monospace;font-size:9px;letter-spacing:.11em;text-transform:uppercase;
+    color:#b0a18b;pointer-events:none;text-align:center;width:min(68vw,680px);line-height:1.5;}
+  #loading{position:fixed;z-index:20;inset:0;display:flex;align-items:center;justify-content:center;
+    background:#0d0b09;color:#d6c7ad;font-family:"SF Mono",Menlo,monospace;font-size:12px;letter-spacing:.14em;
+    text-transform:uppercase;transition:opacity .45s ease;}
+  #loading.hidden{opacity:0;pointer-events:none;}
+  #note{position:fixed;z-index:5;left:clamp(28px,4vw,66px);top:calc(clamp(24px,3.2vw,54px) + 300px);max-width:min(27vw,360px);
+    font-size:11px;line-height:1.5;color:#c0b09a;pointer-events:none;display:none;}
+  @media (max-width:1080px){
+    #brand{width:44vw;} h1{font-size:clamp(36px,6.5vw,70px);} .lede{font-size:13px;}
+    #spec{font-size:8.5px;line-height:1.55;} #hint{display:none;}
+    #modebar button{padding:8px 9px;font-size:9px;} #modebar button small{font-size:8px;}
+    .chip{font-size:8px;padding:5px 6px;}
+  }
+  @media (max-width:760px){
+    #brand{width:60vw;} .lede{display:none;} #scale{top:20px;right:18px;} #scale .small{font-size:8px;}
+    #spec{display:none;}
+    #modebar{left:14px;right:14px;transform:none;flex-wrap:wrap;justify-content:center;}
+    #cenote{bottom:126px;width:90vw;}
+    #spec{top:98px;right:18px;left:18px;width:auto;max-height:calc(100vh - 220px);}
+  }
+</style>
+</head>
+<body>
+<div id="stage" aria-label="Interactive 3D Rainier Square watch tower case"></div>
+
+<header id="brand">
+  <div class="kicker"><i></i>Rainier Square · Seattle</div>
+  <h1>THE<br>WATCH<br>TOWER</h1>
+  <p class="lede">A 1:600 Rainier Square whose crown lifts straight off. Inside: a printed carrier for four bought oval watch pillows.</p>
+</header>
+
+<div id="scale">
+  <div class="big">1:600</div>
+  <button id="detailsBtn" aria-expanded="false" aria-controls="spec">details</button><br>
+  <a id="kitBtn" href="rainier-square-watch-tower-v3-print-kit.zip" download>download print kit<span>3 STLs · guide · 12 previews</span></a>
+</div>
+
+<div id="scrim"></div>
+<div id="spec" role="dialog" aria-modal="true" aria-labelledby="specTitle">
+  <div class="panelHead"><span id="specTitle">Details</span><button id="detailsClose" aria-label="Close details">close</button></div>
+  <div class="specText">
+    <b>454.49 mm</b> tall · <b>170.67 × 120 mm</b> foot<br>
+    <b>4 watches</b> · 44 mm dials · 13 mm thick<br>
+    4 × bought <b>46 × 67 × 36 mm</b> oval pillows<br>
+    crown seam <b>415.50 mm</b> · base engraved<br><b>CHRISTOPHER ALLAN</b><br>
+    pull-off crown: <b>4 magnet pairs</b> · no hinge or external hardware
+  </div>
+  <div class="sectionTitle">To remove a watch</div>
+  <div class="specText">Lift the crown cap straight up. Hook two fingers through the rounded top handle, lift the carrier straight out, then pinch a cushion at its side scallop and slide it forward; the watch stays strapped.</div>
+  <div class="sectionTitle">Finish</div>
+  <div class="optionRow">
+    <button class="chip" id="printBtn" aria-pressed="false">as printed</button>
+    <button class="chip" id="paintBtn" aria-pressed="true">painted</button>
+  </div>
+  <div id="finishLegend" aria-label="Painted finish palette">
+    <span><i style="background:#b6a487"></i>limestone</span>
+    <span><i style="background:#c7b89f"></i>champagne nickel</span>
+    <span><i style="background:#3f3d38"></i>graphite</span>
+    <span><i style="background:#23262b"></i>charcoal</span>
+    <span><i style="background:#c6a15b"></i>gilded engraving</span>
+  </div>
+  <div class="sectionTitle">View</div>
+  <div class="optionRow">
+    <button class="chip" id="watchesBtn" aria-pressed="true">watches</button>
+    <button class="chip" id="spinBtn" aria-pressed="false">spin</button>
+    <button class="chip" id="resetBtn">reset view</button>
+  </div>
+  <div class="sectionTitle">Files</div>
+  <div id="specActions" aria-label="Files">
+    <div class="utilrow">
+      <a class="chip" href="rainier-square-watch-tower-v3-print-kit.zip" download>print kit .zip</a>
+      <a class="chip" href="watch-tower-report.json">report</a>
+      <a class="chip" href="README.md">guide</a>
+    </div>
+    <div class="utilrow">
+      <a class="chip" href="stl/01-case-lower.stl">01 lower stl</a>
+      <a class="chip" href="stl/02-case-lid.stl">02 lid stl</a>
+      <a class="chip" href="stl/03-watch-cassette.stl">03 carrier stl</a>
+    </div>
+  </div>
+</div>
+
+<div id="cenote"></div>
+
+<nav id="modebar" aria-label="View states">
+  <button data-mode="closed" aria-pressed="false"><small>01</small>closed</button>
+  <button data-mode="lid" aria-pressed="false"><small>02</small>lift lid</button>
+  <button data-mode="cassette" aria-pressed="false"><small>03</small>cassette out</button>
+</nav>
+
+<div id="hint"><b>drag</b> to orbit · <b>scroll</b> to zoom</div>
+
+<div id="loading">loading the watch tower…</div>
+<div id="note">Watch and pillow mockups are a visual aid. The oval pillows are bought separately; the printed parts are the three STLs.</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="./viewer.js?v=15"></script>
+</body>
+</html>

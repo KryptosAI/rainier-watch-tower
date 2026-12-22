@@ -1,0 +1,1177 @@
+{
+  "schema": "rainier-square-watch-tower/v3",
+  "title": "Rainier Square Watch Tower — 1:600 four-watch travel case",
+  "edition": "watch-case v3, 2026-12-21",
+  "units": "mm",
+  "axes": "+X east, +Y south, +Z up; local part bottoms at z=0",
+  "scale": "1:600 (uniform 8/3 enlargement of the validated 1:1600 model)",
+  "base_engraving": {
+    "name": "CHRISTOPHER ALLAN",
+    "type": "recessed engraved case-back plaque",
+    "lines": [
+      "C H R I S T O P H E R   A L L A N",
+      "PIÈCE UNIQUE · N° 001 / 001 · MMXXVI",
+      "RAINIER SQUARE · SEATTLE · 47.6092° N · 122.3350° W · 1:600"
+    ],
+    "hallmark": "C A monogram in a split rule",
+    "typefaces": {
+      "name": "Baskerville SemiBold, tracked capitals",
+      "details": "Futura Medium, capitals"
+    },
+    "width_mm": 138.37,
+    "height_mm": 17.4,
+    "depth_mm": 1.4,
+    "detail_depth_mm": 1.0,
+    "frame": "chamfered engraved border, 152 x 20 mm, 0.55 mm deep",
+    "frame_depth_mm": 0.55,
+    "centre_xy_mm": [
+      0.0,
+      47.0
+    ],
+    "glyph_parts": 16,
+    "orientation": "rotated 180 deg from the along-X north-up plan text; reads upright from the +Y / viewer side",
+    "note": "Replaces the inherited 1:1600 'RAINIER SQUARE / SEATTLE · 1:1600' lettering; the north arrow and N remain."
+  },
+  "facade": {
+    "why": "the 1:1600 print abstracted the facade as 12 continuous flutes per face; at 1:600 that reads as a waffle instead of the real scattered mica-aluminium blades",
+    "shaft_skin": "flat tapered curtain-wall envelope; original storey reveals kept; no all-over flutes",
+    "blade_field": {
+      "count": 1339,
+      "by_zone": {
+        "office": 891,
+        "sky": 48,
+        "res": 400
+      },
+      "by_face": {
+        "east": 326,
+        "south": 360,
+        "west": 306,
+        "north": 347
+      },
+      "width_mm_1to600": [
+        1.03,
+        1.09
+      ],
+      "height_mm_1to600": [
+        5.33,
+        6.27
+      ],
+      "depth_mm_1to600": 0.57,
+      "yaw_deg": [
+        6.3,
+        17.8
+      ],
+      "underside_rise_over_depth": "0.40 m / 0.34 m (49.6 deg from horizontal)",
+      "seat": "ray-seated on the actual smooth wall; 0.05 m embedded; union is one connected printed body",
+      "pattern_source": "reviewed web model's chooseFin pattern, same counts"
+    },
+    "photo_audit": {
+      "date": "2026-12-22",
+      "views": [
+        {
+          "source": "Architectural Record / Moris Moreno (May 2021), photos 03-04: looking up across adjoining elevations",
+          "url": "https://www.architecturalrecord.com/articles/15099-rainier-square-by-nbbj"
+        },
+        {
+          "source": "Architectural Record / Moris Moreno (May 2021), photo 02 skyline and photo 05 street elevation",
+          "url": "https://www.architecturalrecord.com/articles/15099-rainier-square-by-nbbj"
+        },
+        {
+          "source": "ARCADE 39.1 Facets of Light, cover view across the faceted corner",
+          "url": "https://arcade-new.squarespace.com/391-rainier-square-facets-of-light"
+        },
+        {
+          "source": "Wikimedia Commons: 4th Avenue & Union Street, May 2020; Seattle August 2024 full-tower views; July 2022 skyline views",
+          "url": "https://commons.wikimedia.org/wiki/Category:Rainier_Square_Tower"
+        }
+      ],
+      "checked": [
+        "all four elevations carry the scattered blade field; there is no bare elevation",
+        "office floors 5-37 carry 891 blades, sky lobby 39-40 carry 48, residential 41-58 carry 400",
+        "mechanical floor 38 and the roof/crown screen carry zero mica blades",
+        "office about 31.1% and residential about 30.9% of bays (sky lobby 33.3%)",
+        "the field is irregular columns and clusters, not a continuous lattice; blades stop below the mechanical band and resume above it",
+        "photo views agree with the existing per-face seeds and bay-width scaling; no face needs an additional or removed zone"
+      ],
+      "counts_by_face": {
+        "east": 326,
+        "south": 360,
+        "west": 306,
+        "north": 347
+      },
+      "not_claimed": "panel-for-panel tracing through perspective photographs; locations use the reviewed deterministic chooseFin point pattern and were audited at the zone/face/rhythm level"
+    },
+    "floor_reveals": "same tapered rings and storey reveal levels as the 1:1600 print; office every floor, deeper every third",
+    "before_after": {
+      "volume_cm3": [
+        2382.2,
+        2477.0
+      ],
+      "faces": [
+        112032,
+        62246
+      ]
+    },
+    "still_true": "base, crown, roof, museum siting and engraved plaque unchanged; only the shaft skin and its blade field are replaced"
+  },
+  "source": {
+    "stl": "printable/stl/rainier-square-1to1600.stl",
+    "stl_sha256": "8750ff61631ae088f48108b08458281363311773636d04816044c00ad686dfc4",
+    "generator": "printable/generate_print.py",
+    "generator_sha256": "83ab827df5218d7a7aa3903806bd6c619875cc21960587f743d8e57d60934419",
+    "watch_generator": "printable/watch-tower/generate_watch_tower.py",
+    "watch_generator_sha256": "bea4dbf494ed7fc3087ba41d12eb9fdd08e7ff4dacd9e1ed71b5d2c6eaf5067a"
+  },
+  "dimensions_mm": {
+    "height_overall": 454.4899,
+    "height_crown_top": 445.6667,
+    "height_body_top": 415.5,
+    "footprint": [
+      170.6667,
+      120.0
+    ],
+    "wall_design": 3.0,
+    "core_cross_section": 53.0,
+    "core_center_xy": [
+      -33.25,
+      -9.25
+    ],
+    "core_z_mm": [
+      48.6667,
+      415.5
+    ],
+    "core_ceiling_top_z_mm": 443.89,
+    "core_ceiling": "stepped shrinking-offset dome from 415.5 to 443.89 mm (replaces the 53 mm flat bridge)",
+    "lid_seam_z_mm": 415.5,
+    "lid_seam_world_m": 240.5,
+    "lid_seam_height_mm": 38.9899
+  },
+  "assumed_purchased_pillow": {
+    "status": "ASSUMED PURCHASED SPEC - not printed, not in any STL",
+    "envelope_mm": {
+      "width_x_mm": 46.0,
+      "depth_y_mm": 36.0,
+      "length_z_mm": 67.0
+    },
+    "example": "PH PandaHall 4 pcs PU-leather watch cushion inserts (46 x 67 x 36 mm listing) or another oval pillow with the same envelope",
+    "source_url": "https://www.amazon.it/dp/B0C7ZBGQNS",
+    "orientation": "67 mm long axis upright (Z); watch dial faces +Y, the front",
+    "assumption_note": "Dimensions are taken from an Amazon listing and are a design assumption, not a certified standard. Measure the actual cushions before printing; vendor sizes vary by a millimetre or more."
+  },
+  "watch_capacity": {
+    "watches": 4,
+    "pillows_required": 4,
+    "pillow_width_mm": 46.0,
+    "pillow_depth_mm": 36.0,
+    "pillow_length_mm": 67.0,
+    "pillow_centre_y_offset_mm": -5.5,
+    "pillow_centre_z_mm": [
+      84.6667,
+      153.6667,
+      222.6667,
+      291.6667
+    ],
+    "pillow_pitch_mm": 69.0,
+    "pillow_gap_between_mm": 2.0,
+    "watch_dial_face": "+Y (front)",
+    "max_watch_dial_mm": 44.0,
+    "max_watch_thickness_mm": 13.0,
+    "max_strap_width_mm": 22.0,
+    "watch_front_clearance_mm": 1.0,
+    "free_core_during_insertion_overall_mm": 53.0,
+    "insert_xy_footprint_mm": [
+      49.6,
+      37.5
+    ],
+    "pillow_rail_inner_gap_mm": 46.4
+  },
+  "removal_ux": {
+    "intent": "take any one watch without spilling or unloading the other three",
+    "sequence": [
+      "Lift the shallow crown cap straight up off the chamber: four hidden magnet pairs hold it, with no hinge or external hardware. Set the cap aside. The carrier's arched top handle sits 47 mm below the rim, with a 46 mm finger opening.",
+      "Hook two fingers through the opening and lift the carrier out by the broad rounded crown. Its rails run between four guide ribs cast into the chamber walls with 0.40 mm clearance each way. Stand it upright on a table.",
+      "Open the watch clasp. Pinch the cushion's exposed leather shoulders through the two 30 x 16 mm side scallops (not the watch) and pull the cushion straight toward you.",
+      "The cushion slides out through the open front with the watch still strapped. The open back also lets you push a cushion forward with a thumb.",
+      "To replace it, slide the cushion back in until its front face is flush with the rail front face."
+    ],
+    "finger_scallops": {
+      "count": 8,
+      "mouth_height_mm": 30.0,
+      "depth_mm": 16.0,
+      "roof_deg": 45,
+      "note": "one mirrored scallop in each side rail at every pillow; self-supporting 45 degree roof, sample-checked 8/8 open"
+    },
+    "grip_lug_height_mm": 14.0,
+    "carrier_top_below_lid_seam_mm": 46.8,
+    "top_carry_handle": {
+      "opening_width_mm": 46.4,
+      "outer_rise_mm": 30.0,
+      "inner_rise_mm": 25.0,
+      "profile": "superellipse roll-top arch (p = 2.8), 30 mm rise; soft broad crown, 25 mm finger opening",
+      "depth_mm": 22.0,
+      "what": "smooth arched carry handle joining the two rails: broad rounded palm grip and a finger opening"
+    },
+    "chamber_guide_ribs": {
+      "count": 4,
+      "where": "fused into the chamber walls (2 side ribs, 2 back ribs); not on the carrier",
+      "side_rib_thickness_mm": 1.3,
+      "back_rib_depth_mm": 2.6,
+      "side_clearance_mm": 0.4,
+      "rear_clearance_mm": 0.4,
+      "what": "the building-side guides replace the unattached add-on runners; the carrier drops between the ribs with 0.4 mm running clearance"
+    },
+    "low_front_sill_above_cushion_bottom_mm": 0.5,
+    "removal_sweep": "each 46 x 36 x 67 mm pillow box and 44 mm dial/13 mm case envelope clears a 90 mm straight-forward (+Y) path after a 0.5 mm lift; swept against the carrier, not just an end pose",
+    "status": "hand-fit design reasoning; not physically tested. Measure the bought pillow and the actual strap before printing."
+  },
+  "registration": {
+    "method": "straight pull-off crown cap, retained by four corner magnet pairs; no hinge, pivot, latch or external hardware",
+    "magnet_centres_xy_mm": [
+      [
+        -59.818,
+        17.318
+      ],
+      [
+        -6.682,
+        17.318
+      ],
+      [
+        -59.818,
+        -35.818
+      ],
+      [
+        -6.682,
+        -35.818
+      ]
+    ],
+    "magnet_count_each_part": 4,
+    "magnet_size": "3 mm diameter x 2 mm thick, recommended N42/N52",
+    "pocket_radius_mm": 1.6,
+    "pocket_depth_mm": 2.0,
+    "lid_pocket_roof": "45 deg cone, +1.8 mm above the flat magnet seat — support-free",
+    "note": "Lift the crown cap straight up to expose the 53 mm chamber. Four blind 3.2 x 2 mm magnet pockets — one pair at each corner — both register and hold it. There is no pivot and nothing projecting from the silhouette."
+  },
+  "parts": {
+    "01-case-lower.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "volume_mm3": 1374429.29,
+      "volume_cm3": 1374.43,
+      "faces": 56734,
+      "vertices": 28139,
+      "bounds_mm": [
+        [
+          -85.3333,
+          -60.0,
+          0.0
+        ],
+        [
+          85.3333,
+          60.0,
+          415.5
+        ]
+      ],
+      "connected_boundary_components": 1,
+      "euler_number": -228,
+      "min_edge_mm": 0.00097,
+      "file_bytes": 2836784,
+      "stl_sha256": "56113d87d7c165abea25fecf59cf6370078a8cc957032a22d1a317f1ec9e9cdd",
+      "local_bounds_mm": [
+        [
+          -85.333,
+          -60.0,
+          0.0
+        ],
+        [
+          85.333,
+          60.0,
+          415.5
+        ]
+      ],
+      "local_z_offset_mm": 0.0
+    },
+    "02-case-lid.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "volume_mm3": 86322.37,
+      "volume_cm3": 86.32,
+      "faces": 6698,
+      "vertices": 3349,
+      "bounds_mm": [
+        [
+          -64.625,
+          -40.625,
+          0.0
+        ],
+        [
+          -1.875,
+          22.125,
+          38.9899
+        ]
+      ],
+      "connected_boundary_components": 1,
+      "euler_number": 0,
+      "min_edge_mm": 0.02,
+      "file_bytes": 334984,
+      "stl_sha256": "1cef554b630027a40bc25c38ce09d6d21cab5c10ce8c5c839af694af5789ea5a",
+      "local_bounds_mm": [
+        [
+          -64.625,
+          -40.625,
+          0.0
+        ],
+        [
+          -1.875,
+          22.125,
+          38.99
+        ]
+      ],
+      "local_z_offset_mm": 415.5
+    },
+    "03-watch-cassette.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "volume_mm3": 48613.56,
+      "volume_cm3": 48.61,
+      "faces": 292,
+      "vertices": 146,
+      "bounds_mm": [
+        [
+          -58.05,
+          -32.75,
+          0.0
+        ],
+        [
+          -8.45,
+          4.75,
+          320.0
+        ]
+      ],
+      "connected_boundary_components": 1,
+      "euler_number": 0,
+      "min_edge_mm": 0.5,
+      "file_bytes": 14684,
+      "stl_sha256": "f8e89449c6f714014f2fe12caf14647ae1c95d094885cbc952a159513bbb17c4",
+      "local_bounds_mm": [
+        [
+          -58.05,
+          -32.75,
+          0.0
+        ],
+        [
+          -8.45,
+          4.75,
+          320.0
+        ]
+      ],
+      "local_z_offset_mm": 48.6667
+    }
+  },
+  "fit": {
+    "cavity_min_sampled_radial_wall_mm": 1.733,
+    "insert_intersection_mm3": 0.0,
+    "assembly_offsets_z_mm": {
+      "01-case-lower.stl": 0.0,
+      "02-case-lid.stl": 415.5,
+      "03-watch-cassette.stl": 48.6667
+    }
+  },
+  "overhang_audit": {
+    "lower": {
+      "definition": "slope_from_horizontal = arccos(-n_z) for downward faces; 0 = flat ceiling, 90 = vertical wall. A face is non-self-supporting when slope < 45 deg (0.05 deg numeric tolerance). Faces on the z=0 build plate are excluded.",
+      "tolerance_deg": 0.05,
+      "bed_contact_area_mm2": 20352.001,
+      "non_bed_surface_area_mm2": 238645.421,
+      "downward_non_bed_area_mm2": 23334.242,
+      "downward_non_bed_area_fraction": 0.09778,
+      "critical_overhang_area_mm2": 0.0,
+      "critical_overhang_faces": 0,
+      "downward_slope_min_deg": 49.546,
+      "slope_bins": [
+        {
+          "slope_from_horizontal_deg": [
+            0,
+            10
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            10,
+            20
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            20,
+            30
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            30,
+            40
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            40,
+            45
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            45,
+            60
+          ],
+          "area_mm2": 3798.461,
+          "faces": 3641
+        },
+        {
+          "slope_from_horizontal_deg": [
+            60,
+            75
+          ],
+          "area_mm2": 14720.562,
+          "faces": 4149
+        },
+        {
+          "slope_from_horizontal_deg": [
+            75,
+            90
+          ],
+          "area_mm2": 4815.219,
+          "faces": 4436
+        }
+      ],
+      "support_required_by_45deg_rule": false,
+      "worst_critical_faces": []
+    },
+    "lid": {
+      "definition": "slope_from_horizontal = arccos(-n_z) for downward faces; 0 = flat ceiling, 90 = vertical wall. A face is non-self-supporting when slope < 45 deg (0.05 deg numeric tolerance). Faces on the z=0 build plate are excluded.",
+      "tolerance_deg": 0.05,
+      "bed_contact_area_mm2": 804.057,
+      "non_bed_surface_area_mm2": 22564.23,
+      "downward_non_bed_area_mm2": 6322.626,
+      "downward_non_bed_area_fraction": 0.28021,
+      "critical_overhang_area_mm2": 0.0004,
+      "critical_overhang_faces": 2,
+      "downward_slope_min_deg": 0.0,
+      "slope_bins": [
+        {
+          "slope_from_horizontal_deg": [
+            0,
+            10
+          ],
+          "area_mm2": 0.0,
+          "faces": 2
+        },
+        {
+          "slope_from_horizontal_deg": [
+            10,
+            20
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            20,
+            30
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            30,
+            40
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            40,
+            45
+          ],
+          "area_mm2": 17.355,
+          "faces": 2
+        },
+        {
+          "slope_from_horizontal_deg": [
+            45,
+            60
+          ],
+          "area_mm2": 4193.3,
+          "faces": 162
+        },
+        {
+          "slope_from_horizontal_deg": [
+            60,
+            75
+          ],
+          "area_mm2": 25.352,
+          "faces": 21
+        },
+        {
+          "slope_from_horizontal_deg": [
+            75,
+            90
+          ],
+          "area_mm2": 2086.619,
+          "faces": 1902
+        }
+      ],
+      "support_required_by_45deg_rule": true,
+      "worst_critical_faces": [
+        {
+          "area_mm2": 0.0002,
+          "slope_from_horizontal_deg": 0.0,
+          "centroid_mm": [
+            -33.2533,
+            -9.2467,
+            28.39
+          ]
+        },
+        {
+          "area_mm2": 0.0002,
+          "slope_from_horizontal_deg": 0.0,
+          "centroid_mm": [
+            -33.2467,
+            -9.2533,
+            28.39
+          ]
+        }
+      ]
+    },
+    "cassette": {
+      "definition": "slope_from_horizontal = arccos(-n_z) for downward faces; 0 = flat ceiling, 90 = vertical wall. A face is non-self-supporting when slope < 45 deg (0.05 deg numeric tolerance). Faces on the z=0 build plate are excluded.",
+      "tolerance_deg": 0.05,
+      "bed_contact_area_mm2": 1860.0,
+      "non_bed_surface_area_mm2": 45100.601,
+      "downward_non_bed_area_mm2": 1790.308,
+      "downward_non_bed_area_fraction": 0.0397,
+      "critical_overhang_area_mm2": 0.0,
+      "critical_overhang_faces": 0,
+      "downward_slope_min_deg": 45.0,
+      "slope_bins": [
+        {
+          "slope_from_horizontal_deg": [
+            0,
+            10
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            10,
+            20
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            20,
+            30
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            30,
+            40
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            40,
+            45
+          ],
+          "area_mm2": 72.408,
+          "faces": 4
+        },
+        {
+          "slope_from_horizontal_deg": [
+            45,
+            60
+          ],
+          "area_mm2": 1717.901,
+          "faces": 16
+        },
+        {
+          "slope_from_horizontal_deg": [
+            60,
+            75
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        },
+        {
+          "slope_from_horizontal_deg": [
+            75,
+            90
+          ],
+          "area_mm2": 0.0,
+          "faces": 0
+        }
+      ],
+      "support_required_by_45deg_rule": false,
+      "worst_critical_faces": []
+    }
+  },
+  "print_estimate": {
+    "total_geometry_cm3": 1509.4,
+    "pla_solid_grams_1.24": 1872.0,
+    "note": "Actual print mass depends on perimeters/infill; the STL is a closed wall geometry."
+  },
+  "checks": [
+    {
+      "name": "source.loads",
+      "ok": true,
+      "detail": "printable/stl/rainier-square-1to1600.stl"
+    },
+    {
+      "name": "source.watertight",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "source.winding",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "source.positive_volume",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "source.scaled_volume",
+      "ok": true,
+      "detail": "2383.5 cm3"
+    },
+    {
+      "name": "base.old_lettering_removed",
+      "ok": true,
+      "detail": "removed old raised lettering; volume -0.72 cm3"
+    },
+    {
+      "name": "base.engraving_frame_inside_top",
+      "ok": true,
+      "detail": "plaque bounds (-76.0, 37.0, 76.0, 57.0)"
+    },
+    {
+      "name": "base.engraving_layout_inside_frame",
+      "ok": true,
+      "detail": "layout bounds (-69.18, 38.36, 69.18, 55.76)"
+    },
+    {
+      "name": "base.engraving_cutter_watertight",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "base.name_cutter_watertight",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "base.name_engraving_watertight",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "base.name_is_recessed",
+      "ok": true,
+      "detail": "recess 1.4 mm deep at (56.9,52.5)"
+    },
+    {
+      "name": "base.old_text_fully_cleared",
+      "ok": true,
+      "detail": "max z 14.667 vs plateau 14.667"
+    },
+    {
+      "name": "facade.smooth_curtain_wall_watertight",
+      "ok": true,
+      "detail": "2382.2 -> 2473.6 cm3 after removing the flutes"
+    },
+    {
+      "name": "facade.blade_count_1339",
+      "ok": true,
+      "detail": "1339 blades: {'office': 891, 'sky': 48, 'res': 400}"
+    },
+    {
+      "name": "facade.blade_zones_match_reference",
+      "ok": true,
+      "detail": "891 office / 48 sky-lobby / 400 residential"
+    },
+    {
+      "name": "facade.blades_ray_seated_on_wall",
+      "ok": true,
+      "detail": "1339/1339 blades hit the curtain wall"
+    },
+    {
+      "name": "facade.blades_are_self_supporting_wedges",
+      "ok": true,
+      "detail": "underside rises 0.40 m over 0.34 m"
+    },
+    {
+      "name": "facade.blades_seated_inside_wall",
+      "ok": true,
+      "detail": "each blade has positive solid volume"
+    },
+    {
+      "name": "facade.blade_union_watertight",
+      "ok": true,
+      "detail": "one manifold"
+    },
+    {
+      "name": "facade.one_connected_body",
+      "ok": true,
+      "detail": "1 components; all 1,339 blades fused to the curtain wall, not floating"
+    },
+    {
+      "name": "cavity.chamfer_inside_outer",
+      "ok": true,
+      "detail": "53 x 53 mm square core clear of outer skin at 56 sampled heights"
+    },
+    {
+      "name": "cavity.clearance_from_actual_outer_surfaces",
+      "ok": true,
+      "detail": "min sampled radial wall = 1.73 mm"
+    },
+    {
+      "name": "cavity.ceiling_shrinks_to_small_cap",
+      "ok": true,
+      "detail": "top cap area 0.000 mm2"
+    },
+    {
+      "name": "cavity.ceiling_under_crown",
+      "ok": true,
+      "detail": "ceiling tip 443.9 < crown top 445.7 - 1.5"
+    },
+    {
+      "name": "shell.watertight",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "shell.winding",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "shell.volume_matches",
+      "ok": true,
+      "detail": "1426.6 cm3"
+    },
+    {
+      "name": "chamber.guide_ribs_watertight",
+      "ok": true,
+      "detail": "four case-integral guide ribs fused to the chamber walls"
+    },
+    {
+      "name": "split.volumes_sum",
+      "ok": true,
+      "detail": "1374.5 + 86.4 cm3"
+    },
+    {
+      "name": "magnets.0.pocket_inside_rim",
+      "ok": true,
+      "detail": "(-59.82,17.32)"
+    },
+    {
+      "name": "magnets.0.pocket_wall",
+      "ok": true,
+      "detail": "clearance 0.76 mm"
+    },
+    {
+      "name": "magnets.1.pocket_inside_rim",
+      "ok": true,
+      "detail": "(-6.68,17.32)"
+    },
+    {
+      "name": "magnets.1.pocket_wall",
+      "ok": true,
+      "detail": "clearance 0.76 mm"
+    },
+    {
+      "name": "magnets.2.pocket_inside_rim",
+      "ok": true,
+      "detail": "(-59.82,-35.82)"
+    },
+    {
+      "name": "magnets.2.pocket_wall",
+      "ok": true,
+      "detail": "clearance 0.76 mm"
+    },
+    {
+      "name": "magnets.3.pocket_inside_rim",
+      "ok": true,
+      "detail": "(-6.68,-35.82)"
+    },
+    {
+      "name": "magnets.3.pocket_wall",
+      "ok": true,
+      "detail": "clearance 0.76 mm"
+    },
+    {
+      "name": "magnets.0.pocket_open_in_lower",
+      "ok": true,
+      "detail": "at z 414.50"
+    },
+    {
+      "name": "magnets.0.pocket_closed_in_lower",
+      "ok": true,
+      "detail": "floor behind magnet"
+    },
+    {
+      "name": "magnets.0.pocket_open_in_lid",
+      "ok": true,
+      "detail": "at z 416.50"
+    },
+    {
+      "name": "magnets.0.pocket_closed_in_lid",
+      "ok": true,
+      "detail": "conical 45 deg roof above magnet"
+    },
+    {
+      "name": "magnets.1.pocket_open_in_lower",
+      "ok": true,
+      "detail": "at z 414.50"
+    },
+    {
+      "name": "magnets.1.pocket_closed_in_lower",
+      "ok": true,
+      "detail": "floor behind magnet"
+    },
+    {
+      "name": "magnets.1.pocket_open_in_lid",
+      "ok": true,
+      "detail": "at z 416.50"
+    },
+    {
+      "name": "magnets.1.pocket_closed_in_lid",
+      "ok": true,
+      "detail": "conical 45 deg roof above magnet"
+    },
+    {
+      "name": "magnets.2.pocket_open_in_lower",
+      "ok": true,
+      "detail": "at z 414.50"
+    },
+    {
+      "name": "magnets.2.pocket_closed_in_lower",
+      "ok": true,
+      "detail": "floor behind magnet"
+    },
+    {
+      "name": "magnets.2.pocket_open_in_lid",
+      "ok": true,
+      "detail": "at z 416.50"
+    },
+    {
+      "name": "magnets.2.pocket_closed_in_lid",
+      "ok": true,
+      "detail": "conical 45 deg roof above magnet"
+    },
+    {
+      "name": "magnets.3.pocket_open_in_lower",
+      "ok": true,
+      "detail": "at z 414.50"
+    },
+    {
+      "name": "magnets.3.pocket_closed_in_lower",
+      "ok": true,
+      "detail": "floor behind magnet"
+    },
+    {
+      "name": "magnets.3.pocket_open_in_lid",
+      "ok": true,
+      "detail": "at z 416.50"
+    },
+    {
+      "name": "magnets.3.pocket_closed_in_lid",
+      "ok": true,
+      "detail": "conical 45 deg roof above magnet"
+    },
+    {
+      "name": "closure.crown_lifts_straight_up_clear",
+      "ok": true,
+      "detail": "20 mm straight lift does not touch the lower case"
+    },
+    {
+      "name": "cassette.watertight",
+      "ok": true,
+      "detail": "cassette"
+    },
+    {
+      "name": "cassette.winding_consistent",
+      "ok": true,
+      "detail": "cassette"
+    },
+    {
+      "name": "cassette.is_volume",
+      "ok": true,
+      "detail": "cassette"
+    },
+    {
+      "name": "cassette.positive_volume",
+      "ok": true,
+      "detail": "cassette"
+    },
+    {
+      "name": "cassette.one_connected_body",
+      "ok": true,
+      "detail": "1 boundary components"
+    },
+    {
+      "name": "cassette.reaches_chamber_floor",
+      "ok": true,
+      "detail": "bottom 48.667 vs floor 48.667"
+    },
+    {
+      "name": "cassette.under_ceiling",
+      "ok": true,
+      "detail": "top 368.67 vs straight-core top 415.50"
+    },
+    {
+      "name": "cassette.fits_53mm_core",
+      "ok": true,
+      "detail": "xy 49.60 x 37.50 mm"
+    },
+    {
+      "name": "cassette.guide_rail_clearance",
+      "ok": true,
+      "detail": "x 0.40 mm/side, rear 0.40 mm against the case guide ribs"
+    },
+    {
+      "name": "cassette.pillow_rails_within_chamber",
+      "ok": true,
+      "detail": "inner rail gap 46.4 mm for 46 mm pillow; 1.70 mm guide clearance to chamber wall"
+    },
+    {
+      "name": "cassette.pillow_and_watch_front_clear",
+      "ok": true,
+      "detail": "watch front y offset 25.50 vs chamber 26.50"
+    },
+    {
+      "name": "cassette.upright_pillow_clearance",
+      "ok": true,
+      "detail": "2.0 mm between stacked pillows"
+    },
+    {
+      "name": "cassette.side_grip_ears",
+      "ok": true,
+      "detail": "side rails extend 14.0 mm above the top pillow for lifting"
+    },
+    {
+      "name": "cassette.finger_scallops_open",
+      "ok": true,
+      "detail": "8/8 finger scallops open at the rail front"
+    },
+    {
+      "name": "cassette.finger_scallops_leave_rails",
+      "ok": true,
+      "detail": "8/8 rail backs remain solid behind the scallop"
+    },
+    {
+      "name": "cassette.top_carry_handle",
+      "ok": true,
+      "detail": "finger opening under the arch; top at z 368.7 mm"
+    },
+    {
+      "name": "cassette.bought_pillow_envelope_clear",
+      "ok": true,
+      "detail": "4 x 46x67x36 mm pillow boxes: 0.0000 mm3 intersect"
+    },
+    {
+      "name": "cassette.watch_envelope_clear",
+      "ok": true,
+      "detail": "4 x 44 mm dia x 13 mm watch boxes: 0.0000 mm3 intersect"
+    },
+    {
+      "name": "cassette.removal_sweep_clear_after_0p5mm_lift",
+      "ok": true,
+      "detail": "4/4 pillow + watch sweeps clear a 90 mm forward path"
+    },
+    {
+      "name": "fit.insert_does_not_intersect_lower",
+      "ok": true,
+      "detail": "intersection 0.000 mm3 (positioned at z=48.67)"
+    },
+    {
+      "name": "fit.insert_does_not_intersect_lid",
+      "ok": true,
+      "detail": "intersection 0.000 mm3 (positioned at z=48.67)"
+    },
+    {
+      "name": "export.lower.bottom_at_zero",
+      "ok": true,
+      "detail": "0.00000"
+    },
+    {
+      "name": "export.lid.bottom_at_zero",
+      "ok": true,
+      "detail": "0.00000"
+    },
+    {
+      "name": "export.cassette.bottom_at_zero",
+      "ok": true,
+      "detail": "0.00000"
+    },
+    {
+      "name": "overhang.lower_support_free_by_45deg_rule",
+      "ok": true,
+      "detail": "critical area 0.0 mm2"
+    },
+    {
+      "name": "overhang.cassette_support_free_by_45deg_rule",
+      "ok": true,
+      "detail": "critical area 0.0 mm2"
+    },
+    {
+      "name": "overhang.lid_support_free_by_45deg_rule",
+      "ok": true,
+      "detail": "only a sub-print-resolution 0.0004 mm2 ceiling-apex cap remains; all magnet-pocket ceilings now use 45 deg cones"
+    },
+    {
+      "name": "lower.watertight",
+      "ok": true,
+      "detail": "lower"
+    },
+    {
+      "name": "lower.winding_consistent",
+      "ok": true,
+      "detail": "lower"
+    },
+    {
+      "name": "lower.is_volume",
+      "ok": true,
+      "detail": "lower"
+    },
+    {
+      "name": "lower.positive_volume",
+      "ok": true,
+      "detail": "lower"
+    },
+    {
+      "name": "lower.one_connected_body",
+      "ok": true,
+      "detail": "1 boundary components"
+    },
+    {
+      "name": "lid.watertight",
+      "ok": true,
+      "detail": "lid"
+    },
+    {
+      "name": "lid.winding_consistent",
+      "ok": true,
+      "detail": "lid"
+    },
+    {
+      "name": "lid.is_volume",
+      "ok": true,
+      "detail": "lid"
+    },
+    {
+      "name": "lid.positive_volume",
+      "ok": true,
+      "detail": "lid"
+    },
+    {
+      "name": "lid.one_connected_body",
+      "ok": true,
+      "detail": "1 boundary components"
+    },
+    {
+      "name": "cassette.watertight",
+      "ok": true,
+      "detail": "cassette"
+    },
+    {
+      "name": "cassette.winding_consistent",
+      "ok": true,
+      "detail": "cassette"
+    },
+    {
+      "name": "cassette.is_volume",
+      "ok": true,
+      "detail": "cassette"
+    },
+    {
+      "name": "cassette.positive_volume",
+      "ok": true,
+      "detail": "cassette"
+    },
+    {
+      "name": "cassette.one_connected_body",
+      "ok": true,
+      "detail": "1 boundary components"
+    },
+    {
+      "name": "reload.01-case-lower.stl.watertight",
+      "ok": true,
+      "detail": "01-case-lower.stl"
+    },
+    {
+      "name": "reload.01-case-lower.stl.volume",
+      "ok": true,
+      "detail": "01-case-lower.stl"
+    },
+    {
+      "name": "reload.02-case-lid.stl.watertight",
+      "ok": true,
+      "detail": "02-case-lid.stl"
+    },
+    {
+      "name": "reload.02-case-lid.stl.volume",
+      "ok": true,
+      "detail": "02-case-lid.stl"
+    },
+    {
+      "name": "reload.03-watch-cassette.stl.watertight",
+      "ok": true,
+      "detail": "03-watch-cassette.stl"
+    },
+    {
+      "name": "reload.03-watch-cassette.stl.volume",
+      "ok": true,
+      "detail": "03-watch-cassette.stl"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "ok": true,
+    "checks_total": 103,
+    "checks_passed": 103,
+    "checks_failed": 0,
+    "overall_height_mm": 454.4899,
+    "footprint_mm": [
+      170.67,
+      120.0
+    ],
+    "watch_capacity": 4,
+    "shell_volume_cm3": 1460.8,
+    "insert_volume_cm3": 48.6
+  }
+}
